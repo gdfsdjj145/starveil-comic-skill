@@ -1,6 +1,6 @@
 ---
 name: starveil-comic-studio
-description: Skill-First comic & webtoon production desk (`SKILL.md` + zero-dep `starveil` CLI with automatic 1-click browser sign-in — no MCP config or restart needed; optional Streamable HTTP MCP at https://starveilai.com/api/mcp). Keeps your host agent as writer and local file manager while adding 0-credit photo OC vaults, continuous multi-page comics, drag-to-box repair, Live Studio 2.0 canvas, and 6-language translation.
+description: Render continuous multi-page comics, 9:16 vertical webtoons, 0-credit photo OC locks, 0..1 drag-to-box speech-bubble repairs, and 6-language art-preserving translations directly from your terminal or coding agent via zero-dep `starveil` CLI + Live Studio 2.0 (auto 1-click browser sign-in, no MCP config or restart needed; optional MCP at https://starveilai.com/api/mcp). Use whenever the user asks to generate, edit, continue, or translate comic or webtoon artwork.
 ---
 
 # StarVeil AI — Skill-First Comic & Webtoon Studio (Zero MCP Setup Needed)
