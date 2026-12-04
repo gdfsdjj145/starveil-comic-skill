@@ -1,8 +1,8 @@
-# 🎨 StarVeil Comic Skills — Open-Source Agent Skills for Comics, Dev Strips & Game Cutscenes
+# 🎨 StarVeil AI — Skill-First AI Comic & Webtoon Agent Skills (6 MIT Skills + Live Studio 2.0)
 
 > **6 MIT-licensed Agent Skills (`skills/*/SKILL.md`) for Claude Code, Codex, Cursor, Antigravity, Gemini CLI & OpenClaw.**
 > **5 skills work 100% offline with zero login and zero cost** (script-to-panel direction, git changelog 4-panel comics, 7-point visual QA & 3-zone box repair, 6-language comic localization, and indie game cutscene comics).
-> **Optional 1-command rendering** plugs in the zero-dependency `starveil` CLI & Live Studio 2.0 (auto 1-click browser login, 0-cr photo OC lock, 1st page + 1st edit free — zero `mcp.json` editing or IDE restart).
+> **Optional 1-command rendering** plugs in **[StarVeil AI](https://starveilai.com)**'s zero-dependency `starveil` CLI & Live Studio 2.0 (auto 1-click browser login, 0-cr photo OC lock, 1st page + 1st edit free — zero `mcp.json` editing or IDE restart).
 
 <p align="center">
   <a href="https://starveilai.com/labs"><img src="https://img.shields.io/badge/Interactive_Labs-3_Zero--Login_Demos-10B981?style=for-the-badge" alt="Interactive Labs" /></a>
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/starveil-studio-demo.gif" alt="StarVeil 2.0 Agent Comic Studio Demo" width="100%" />
+  <img src="./assets/starveil-studio-demo.gif" alt="StarVeil AI 2.0 Agent Comic Studio Demo" width="100%" />
 </p>
 
 ---
@@ -130,6 +130,7 @@ All 5 craft skills in `skills/` are **free MIT open source forever**. When you o
 
 ## 🔗 Ecosystem & Related Projects
 
+- **Official Site**: [StarVeil AI (starveilai.com)](https://starveilai.com) · [Agent Setup Docs](https://starveilai.com/agents)
 - **Interactive Zero-Login Labs**: [https://starveilai.com/labs](https://starveilai.com/labs)
 - **Universal Agent Bootstrap**: [https://starveilai.com/install.md](https://starveilai.com/install.md)
 - **Direct Single-File Skill**: [https://starveilai.com/SKILL.md](https://starveilai.com/SKILL.md)
